@@ -68,6 +68,10 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="Vista\Administrador\GestionAprendiz.aspx" />
+    <Content Include="Vista\Administrador\GestionFicha.aspx" />
+    <Content Include="Vista\Administrador\GestionInstructores.aspx" />
+    <Content Include="Vista\Administrador\GestionPrograma.aspx" />
     <Content Include="Vista\Auth\Login.aspx" />
     <Content Include="Vista\CSS\Img\logoSena.png" />
     <Content Include="Vista\CSS\Login.css" />
@@ -77,14 +81,55 @@
     <Compile Include="Datos\AdministradorD.cs" />
     <Compile Include="Datos\AprendizD.cs" />
     <Compile Include="Datos\ConexionDB.cs" />
+    <Compile Include="Datos\FichaD.cs" />
     <Compile Include="Datos\InstructorD.cs" />
+    <Compile Include="Datos\ProgramaD.cs" />
     <Compile Include="Logica\AdministradorL.cs" />
     <Compile Include="Logica\AprendizL.cs" />
+    <Compile Include="Logica\FichaL.cs" />
     <Compile Include="Logica\InstructorL.cs" />
+    <Compile Include="Logica\ProgramaL.cs" />
     <Compile Include="Modelo\Administrador.cs" />
     <Compile Include="Modelo\Aprendiz.cs" />
+    <Compile Include="Modelo\Ficha.cs" />
     <Compile Include="Modelo\Instructor.cs" />
+    <Compile Include="Modelo\Programa.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Vista\Administrador\EstructuraAdministrador.Master.cs">
+      <DependentUpon>EstructuraAdministrador.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\Administrador\EstructuraAdministrador.Master.designer.cs">
+      <DependentUpon>EstructuraAdministrador.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Vista\Administrador\GestionAprendiz.aspx.cs">
+      <DependentUpon>GestionAprendiz.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\Administrador\GestionAprendiz.aspx.designer.cs">
+      <DependentUpon>GestionAprendiz.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Vista\Administrador\GestionFicha.aspx.cs">
+      <DependentUpon>GestionFicha.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\Administrador\GestionFicha.aspx.designer.cs">
+      <DependentUpon>GestionFicha.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Vista\Administrador\GestionInstructores.aspx.cs">
+      <DependentUpon>GestionInstructores.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\Administrador\GestionInstructores.aspx.designer.cs">
+      <DependentUpon>GestionInstructores.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Vista\Administrador\GestionPrograma.aspx.cs">
+      <DependentUpon>GestionPrograma.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Vista\Administrador\GestionPrograma.aspx.designer.cs">
+      <DependentUpon>GestionPrograma.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Vista\Auth\Login.aspx.cs">
       <DependentUpon>Login.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -95,6 +140,7 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />
+    <Content Include="Vista\Administrador\EstructuraAdministrador.Master" />
     <None Include="Web.Debug.config">
       <DependentUpon>Web.config</DependentUpon>
     </None>
@@ -103,7 +149,6 @@
     </None>
   </ItemGroup>
   <ItemGroup>
-    <Folder Include="Vista\Administrador\" />
     <Folder Include="Vista\Aprendiz\" />
     <Folder Include="Vista\Instructor\" />
   </ItemGroup>
